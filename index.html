@@ -1,0 +1,149 @@
+<body>
+  <header>
+    <h1>News Portal</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Beranda</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Selamat Datang di Portal Berita</h2>
+    </section>
+    <section class="cards">
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Bitcoin_BTC_golden_coin_with_the_symbol.jpg" alt="Artikel 1">
+        <h3>Bitcoin Alami Koreksi Tipis</h3>
+        <p>Analis Soroti Potensi Tekanan Jual Global dan Pasar Kritis.</p>
+      </div>
+      <div class="card">
+        <img src="https://cms.disway.id/uploads/c59a19ce19df49f9dd34881d835b29b9.jpg" alt="Artikel 2">
+        <h3>Liverpool Incar Eduardo Camavinga</h3>
+        <p>Real Madrid Mulai Buka Peluang Transfer</p>
+      </div>
+      <div class="card">
+        <img src="https://fraksigolkar.com/images/post/201IMG_9652.jpeg" alt="Artikel 3">
+        <h3>Bahlil Soal Nasib Harga Baru BBM Nonsubsidi</h3>
+        <p>Doakan Minyak Turun - Energi</p>
+      </div>
+      <div class="card">
+        <img src="https://jektvnews.disway.id/uploads/78whatsapp-image-20200727-at-16.53.15.jpeg" alt="Artikel 3">
+        <h3>Mengenal Covid Cicada</h3>
+        <p>Gejala, Varian BA.3.2, dan Antisipasinya</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.audleytravel.com/2478/1770/79/16027396-pura-ulun-danu-bratan-bali.jpg" alt="Artikel 3">
+        <h3>Mau Liburan di Bali?</h3>
+        <p>5 Tempat Wisata Menarik Ini Bisa Jadi Pilihan</p>
+      </div>
+      <div class="card">
+        <img src="https://asset.kompas.com/crops/cQP5C_b2JERFR9SVM5YsQsxqoQ8=/0x0:1080x720/1200x800/data/photo/2026/04/09/69d79eb56744d.png" alt="Artikel 3">
+        <h3>Intel Resmi Gabung Terafab</h3>
+        <p>Proyek Chip AI Raksasa Milik Elon Musk</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Portal Berita</p>
+  </footer>
+</body>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  ...
+  <script src="script.js"></script>
+</body>
+<!-- Form Artikel -->
+<section>
+  <h2>Kirim Artikel</h2>
+  <form id="formArtikel">
+    <label>Judul: <input type="text" id="judul"></label>
+    <span class="error" id="errorJudul"></span><br>
+
+    <label>Email: <input type="email" id="email"></label>
+    <span class="error" id="errorEmail"></span><br>
+
+    <label>Password: <input type="password" id="password"></label>
+    <span class="error" id="errorPassword"></span><br>
+
+    <label>Kategori:
+      <select id="kategori">
+        <option value="">--Pilih--</option>
+        <option value="teknologi">Teknologi</option>
+        <option value="politik">Politik</option>
+        <option value="Olahraga">Olahraga</option>
+        <option value="Kesehatan">Kesehatan</option>
+        <option value="Lifestyle">Lifestyle</option>
+        <option value="Ekonomi">Ekonomi</option>
+      </select>
+    </label>
+    <span class="error" id="errorKategori"></span><br>
+
+    <button type="submit">Kirim</button>
+  </form>
+</section>
+
+<!-- Pencarian Artikel -->
+<section>
+  <h2>Pencarian Artikel</h2>
+  <input type="text" id="searchInput" placeholder="Cari artikel...">
+  <button id="searchBtn">Cari</button>
+  <button id="addBtn">Tambah Artikel</button>
+  <button id="deleteBtn">Hapus Artikel</button>
+  <div id="hasilPencarian" class="cards"></div>
+</section>
+
+<section class="cards">
+  <!-- Artikel 1–6 sebelumnya -->
+  
+  </div>
+</section>
+<section class="form-section">
+  <h2>Kirim Artikel Anda</h2>
+  <form id="formArtikel">
+    <!-- Nama Penulis -->
+    <label for="nama">Nama Penulis</label>
+    <input type="text" id="nama" name="nama" placeholder="Nama lengkap Anda" required>
+    <span class="error" id="errorNama"></span><br>
+
+    <!-- Email Kontributor -->
+    <label for="email">Email Kontributor</label>
+    <input type="email" id="email" name="email" placeholder="contoh@web.com" required>
+    <span class="error" id="errorEmail"></span><br>
+
+    <!-- ID Anggota -->
+    <label for="idAnggota">ID Anggota (Angka Positif)</label>
+    <input type="number" id="idAnggota" name="idAnggota" placeholder="Misal: 12345" min="1" required>
+    <span class="error" id="errorId"></span><br>
+
+    <!-- Kategori Berita -->
+    <label for="kategori">Kategori Berita</label>
+    <select id="kategori" name="kategori" required>
+      <option value="">--Pilih Kategori--</option>
+      <option value="teknologi">Teknologi</option>
+      <option value="politik">Politik</option>
+      <option value="olahraga">Olahraga</option>
+      <option value="ekonomi">Ekonomi</option>
+    </select>
+    <span class="error" id="errorKategori"></span><br>
+
+    <!-- Tipe Konten -->
+    <label>Tipe Konten</label><br>
+    <input type="radio" id="berita" name="tipe" value="Berita" required>
+    <label for="berita">Berita</label>
+    <input type="radio" id="opini" name="tipe" value="Opini">
+    <label for="opini">Opini</label>
+    <span class="error" id="errorTipe"></span><br>
+
+    <!-- Isi Berita -->
+    <label for="isi">Isi Berita</label>
+    <textarea id="isi" name="isi" rows="5" placeholder="Tulis isi berita di sini..." required></textarea>
+    <span class="error" id="errorIsi"></span><br>
+
+    <button type="submit">Kirim Artikel</button>
+  </form>
+</section>
